@@ -15,6 +15,11 @@ A turn based asymmetric strategy game on a square isometric grid with 3/4 view, 
 * Health potion for +HP
 * Uncurse salve to cure drain life
 
+![image](https://user-images.githubusercontent.com/493848/168333504-07b9f9b1-b3ac-41f3-8110-5b1b81e62688.png)
+
+32x48 pixel {standing, walking x 8, sitting} in 4 directions, dead x2
+https://opengameart.org/content/isometric-people
+
 ### Environment
 
 ![image](https://user-images.githubusercontent.com/493848/168330990-39d2f2d6-1e9e-4947-8d85-e56fc5f2a836.png)
