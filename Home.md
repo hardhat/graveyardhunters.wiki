@@ -2,6 +2,8 @@
 
 A turn based asymmetric strategy game on a square isometric grid with 3/4 view, with the player as hunter going against waves of enemies.
 
+![image](https://user-images.githubusercontent.com/493848/168395312-83331ab5-d26c-497e-8a9c-cd0391ea69c4.png)
+
 ### Enemy Types
 
 * Bat - attacks: drink blood (bat gains HP)
@@ -22,7 +24,8 @@ https://opengameart.org/content/isometric-people
 
 ### Environment
 
-![image](https://user-images.githubusercontent.com/493848/168330990-39d2f2d6-1e9e-4947-8d85-e56fc5f2a836.png)
+![image](https://user-images.githubusercontent.com/493848/168395341-d19d9d4c-3973-40e9-9d9f-6200e2903891.png)
+
 Using tiles from: https://opengameart.org/content/isometric-64x64-outside-tileset
 
 * Graveyard grass (passable)
