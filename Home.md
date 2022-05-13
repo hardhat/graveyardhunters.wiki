@@ -2,7 +2,7 @@
 
 A turn based asymmetric strategy game on a square isometric grid with 3/4 view, with the player as hunter going against waves of enemies.
 
-![image](https://user-images.githubusercontent.com/493848/168395312-83331ab5-d26c-497e-8a9c-cd0391ea69c4.png)
+![image](https://user-images.githubusercontent.com/493848/168395556-09f96174-f02c-49ca-a00e-f3a08e036c2f.png)
 
 ### Enemy Types
 
