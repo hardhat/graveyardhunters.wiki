@@ -17,6 +17,9 @@ A turn based asymmetric strategy game on a square isometric grid with 3/4 view, 
 
 ### Environment
 
+![image](https://user-images.githubusercontent.com/493848/168330990-39d2f2d6-1e9e-4947-8d85-e56fc5f2a836.png)
+Using tiles from: https://opengameart.org/content/isometric-64x64-outside-tileset
+
 * Graveyard grass (passable)
 * Graveyard mound of dirt (passable)
 * Head stone of various styles (impassable)
