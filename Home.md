@@ -17,7 +17,7 @@ A turn based asymmetric strategy game on a square isometric grid with 3/4 view, 
 
 ![image](https://user-images.githubusercontent.com/493848/168333504-07b9f9b1-b3ac-41f3-8110-5b1b81e62688.png)
 
-32x48 pixel {standing, walking x 8, sitting} in 4 directions, dead x2
+64x96 (double the sample below: 32x48) pixel {standing, walking x 8, sitting} in 4 directions, dead x2
 https://opengameart.org/content/isometric-people
 
 ### Environment
