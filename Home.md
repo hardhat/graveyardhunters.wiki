@@ -13,3 +13,11 @@ A turn based asymmetric strategy game on a square isometric grid with 3/4 view, 
 
 * Attacks: throwing dagger (HP damage to target), holy water (freeze), stake (kill un-dead)
 * Health pack for +HP?
+
+### Environment
+
+* Graveyard grass (passable)
+* Graveyard mound of dirt (passable)
+* Head stone of various styles (impassable)
+* Skyline
+* Grid (3/4 view isometric)
